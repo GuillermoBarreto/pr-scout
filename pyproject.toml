@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pr-scout"
+version = "0.1.0"
+description = "AI-assisted pull request reviewer that works offline first"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Guillermo Barreto" }]
+requires-python = ">=3.10"
+
+[project.scripts]
+pr-scout = "pr_scout.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
